@@ -1,4 +1,4 @@
-\# Previsão de Temperatura Média Mensal
+# Previsão de Temperatura Média Mensal
 
 
 
@@ -10,11 +10,11 @@ A solução integra:
 
 
 
-\*   Coleta automática de dados históricos de temperatura dos últimos 25 anos, usando APIs meteorológicas gratuitas (\*\*Open-Mateo\*\*).
+*   Coleta automática de dados históricos de temperatura dos últimos 25 anos, usando APIs meteorológicas gratuitas (**Open-Mateo**).
 
 
 
-\*   Pré-processamento completo, com conversão dos dados brutos para médias mensais, normalização e preparação das sequências temporais.
+*   Pré-processamento completo, com conversão dos dados brutos para médias mensais, normalização e preparação das sequências temporais.
 
 
 
@@ -26,19 +26,19 @@ Com o modelo treinado, o sistema:
 
 
 
-\*   Gera previsões para os próximos 12 meses.
+*   Gera previsões para os próximos 12 meses.
 
 
 
-\*   Cria gráficos comparativos entre dados reais e previstos, incluindo histórico e projeções futuras.
+*   Cria gráficos comparativos entre dados reais e previstos, incluindo histórico e projeções futuras.
 
 
 
-\*   Exporta os resultados para CSV, permitindo análise externa ou uso em relatórios.
+*   Exporta os resultados para CSV, permitindo análise externa ou uso em relatórios.
 
 
 
-\*   Exibe visualizações claras e amigáveis diretamente no Google Colab, podendo carregar ou salvar modelos prontos.
+*   Exibe visualizações claras e amigáveis diretamente no Google Colab, podendo carregar ou salvar modelos prontos.
 
 
 
